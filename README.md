@@ -13,6 +13,9 @@ AF-ARAG-AICO is a research-stage, prompt-driven specialization of AF-ARAG (Agent
 |---|---|
 | [FRAMEWORK.md](FRAMEWORK.md) | Methodological specification, ontology, formal change metrics, agent roles, quality gates, checkpoints and pilot results |
 | [MASTER_PROMPT.md](MASTER_PROMPT.md) | Self-contained English operational prompt, with default AICO query, search plan, source catalog, data contract, orchestration and prompt evolution |
+## Research Results
+
+[Ukrainian-language corpus of documents on AI conflictology](RESULT_UA.md) — a collection of 84 case profiles and 143 source records, compiled using the AF-ARAG-AICO framework.
 
 ## Quick start
 
