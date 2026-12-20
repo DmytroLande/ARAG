@@ -5,6 +5,7 @@
 Adaptive construction of evidence-linked retrieval-augmented generation (RAG) corpora for AI conflictology using multi-agent technologies.
 
 AF-ARAG-AICO is a research-stage, prompt-driven specialization of AF-ARAG (AgentFlow Adaptive RAG), building on the AgentFlow and HAAG methodologies. It iteratively improves both a domain-specific corpus and the master prompt that constructs it.
+![AF-ARAG-AICO 1.0 — Framework overview](PIC/ris1.png)
 
 ## Repository contents
 
