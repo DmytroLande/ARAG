@@ -44,6 +44,9 @@ flowchart LR
 ```
 
 The stabilization metric is the maximum of the volume and composition changes for active documents and accepted core cases. Composition change includes additions, removals and substantive revisions of shared stable IDs. Coverage, provenance, integrity and quality gates prevent false convergence caused by inadequate search.
+## Multi-agent architecture
+
+![AF-ARAG-AICO 1.0 — Agent interaction architecture](PIC/ris2.png)
 
 ## Preliminary evidence
 
@@ -77,3 +80,4 @@ Suggested description: "Multi-agent adaptive construction of evidence-linked RAG
 
 The repository owner should add the verified authorship, affiliations, publication identifiers and chosen license before public release. No license grant or external publication is implied by this package.
 
+© 2026 Dmytro Lande.
