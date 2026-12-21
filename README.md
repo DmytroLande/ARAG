@@ -13,9 +13,14 @@ AF-ARAG-AICO is a research-stage, prompt-driven specialization of AF-ARAG (Agent
 |---|---|
 | [FRAMEWORK.md](FRAMEWORK.md) | Methodological specification, ontology, formal change metrics, agent roles, quality gates, checkpoints and pilot results |
 | [MASTER_PROMPT.md](MASTER_PROMPT.md) | Self-contained English operational prompt, with default AICO query, search plan, source catalog, data contract, orchestration and prompt evolution |
+| [RESULT_UA.md](RESULT_UA.md) | Ukrainian-language pilot corpus: 84 case profiles and 143 source records |
+| [AICO_CORPUS_EN.md](AICO_CORPUS_EN.md) | English-language pilot corpus: 105 source-linked records |
+
 ## Research Results
 
 [Ukrainian-language corpus of documents on AI conflictology](RESULT_UA.md) — a collection of 84 case profiles and 143 source records, compiled using the AF-ARAG-AICO framework.
+
+[English-language extended corpus on AI conflictology](AICO_CORPUS_EN.md) — 105 source-linked records, compiled using the AF-ARAG-AICO framework.
 
 ## Quick start
 
@@ -47,6 +52,7 @@ flowchart LR
 ```
 
 The stabilization metric is the maximum of the volume and composition changes for active documents and accepted core cases. Composition change includes additions, removals and substantive revisions of shared stable IDs. Coverage, provenance, integrity and quality gates prevent false convergence caused by inadequate search.
+
 ## Multi-agent architecture
 
 ![AF-ARAG-AICO 1.0 — Agent interaction architecture](PIC/ris2.png)
@@ -68,7 +74,7 @@ The working source registry changed by at least 71 IDs. Stabilization was not ac
 
 This repository contains a methodology and instructions, not an executable standalone software service. Web research requires actual authorized tools; true agent orchestration, structured storage, indexing and metric calculation require corresponding runtime capabilities. The prompt explicitly forbids inventing these actions or their results.
 
-Pilot data, personal records, third-party full texts and vector indexes are not included in this package. Use the output contract in the master prompt for new runs. Preserve sources and prior versions; use lawful summaries and links.
+The derived pilot corpus outputs, [RESULT_UA.md](RESULT_UA.md) and [AICO_CORPUS_EN.md](AICO_CORPUS_EN.md), are included in this package. Other raw pilot data, personal records, third-party full texts and vector indexes are not included. Use the output contract in the master prompt for new runs. Preserve sources and prior versions; use lawful summaries and links.
 
 ## Version and research status
 
@@ -76,11 +82,5 @@ Pilot data, personal records, third-party full texts and vector indexes are not 
 - Master prompt: 1.0 under the new AF-ARAG-AICO designation, inheriting AICO 1.1 and the proposed adaptive stabilization extension.
 - Date: 2026-12-20.
 - Status: preliminary research methodology; further independent and controlled evaluation required.
-
-Suggested repository name: `AF-ARAG-AICO`.
-
-Suggested description: "Multi-agent adaptive construction of evidence-linked RAG corpora for AI conflictology with controlled master-prompt evolution."
-
-The repository owner should add the verified authorship, affiliations, publication identifiers and chosen license before public release. No license grant or external publication is implied by this package.
 
 © 2026 Dmytro Lande.
